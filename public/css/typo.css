@@ -1,0 +1,177 @@
+	p, .p { padding-bottom:18px }
+	
+	.p0 { padding-bottom:0 }
+	
+	.p1 { padding-bottom:25px }
+	
+	.p2 { padding-bottom:15px }
+	
+	a { color:#feb21e; outline:none; cursor:pointer; text-decoration:none }
+	
+	a:hover { text-decoration:underline }
+	
+	.link-1 { font-size:13px; display:inline-block }
+
+	.link-2 {
+		
+		font-size:20px; line-height:1.4em; color:#fff; margin:-6px 0 0; font-style:italic; display:inline;
+		
+		-webkit-transition: all 0.3s ease; -moz-transition: all 0.3s ease; -o-transition: all 0.3s ease; transition: all 0.3s ease
+	}
+
+	.link-2:hover {color:#fea017;text-decoration:none;}
+
+	
+	h1, h2, h3, h4, h5, h6 {
+		
+		line-height:1.3em;color:#fff;font-family: Sans-Serif;padding:0 0 19px;letter-spacing:-1px; text-shadow:1px 1px 1px rgba(0,0,0, .5);
+	}
+	
+	h1{font-size:35px;}
+	
+	h2{font-size:32px;}
+	
+	h3{font-size:28px;}
+	
+	h4{font-size:27px;}
+	
+	h5{font-size:24px;}
+	
+	h6{font-size:20px;}
+	
+	div.aside { margin-left: -3%; padding-left: 3% }
+	
+	.border-top{padding-top:32px;background:url(../img/border-top.png) top left repeat-x }
+	
+	.list-1.margin-right { margin-right:102px }
+	
+	.list-1.border li { border-color:#383433 }
+	
+	.list-1.color-1 a { color:#676361 }
+	
+	.list-1 li { padding:10px 0 11px;border-top:1px solid #e8e8e8 }
+	
+	.list-1 li:first-child { border:none }
+	
+	.list-1 li a{color:#feb21e;}
+	
+	.list-1 li a:hover{color:#fff;text-decoration:none;}
+	
+	.spacer{ background:url(../img/divider.png) 0 0 repeat-y; padding-left: -1px }
+	
+	a.block{display:block;margin-left: 1px; padding:15px 0 16px 20px;text-decoration:none;position:relative;}
+	
+	a.block h4:hover{color:#FEB21E !important;}
+
+	.partners .c3{ margin-bottom: 30px; }
+
+	.partners .h { line-height: 100px; font-size: 40px }
+
+	.partners img {
+		
+		width: 95%; border:5px solid #fff;
+		
+		-webkit-transition: all 0.3s ease; -moz-transition: all 0.3s ease; -o-transition: all 0.3s ease; transition: all 0.3s ease
+	}
+
+	.partners img:hover { border-color:#feb21e }
+
+	.dropcap { 
+		font-size:60px; line-height:1.2em; color:#fff; float:left; text-align:center; width:76px; 
+		
+		border-radius:38px;padding:2px 0;margin:0 12px 0 0;background:#908985;text-transform:uppercase
+	}
+	
+	.box {
+		
+		background:  #444; /* fallback for non rgba */
+					
+		background: rgba(255,255,255,0.25); color:#676361; box-shadow:1px 1px 4px rgba(0,0,0,.18); 
+		
+		border-radius: 10px; text-align: center; padding-bottom: 16px;
+
+		-webkit-transition: all 0.3s ease;-moz-transition: all 0.3s ease;-o-transition: all 0.3s ease;transition: all 0.3s ease;
+		
+		display:block; overflow:hidden
+	}
+	
+	.box:hover { background: #666; /* fallback for non rgba */ background: rgba(255,255,255,0.4); color:#fff }
+	
+	.box ul { display: none } .box:hover ul { display: block }
+
+	.box img {
+		
+		border-radius: 5px; display: block; margin: 40px auto 10px auto; box-shadow: 0 5px 10px rgba(0,0,0,0.1); 
+		
+		border: 10px solid #ddd; /* fallback for non rgba */ border: 10px solid rgba(255,255,255,0.8)
+	}
+
+	.box a {
+		
+		display: block; margin: 0 auto; font-size:20px;line-height:1.2em;display:inline-block;position:relative;color:#FFF;font-style:italic;
+	
+		-webkit-transition: all 0.3s ease;-moz-transition: all 0.3s ease;-o-transition: all 0.3s ease;transition: all 0.3s ease
+	}
+
+	.box a:hover {color:#fea017;text-decoration:none;}
+
+	.map { border:5px solid #fff; display: inline-block }
+
+	.form_wrapper {
+		
+		margin-top: 50px; background: #444; /* fallback for non rgba */ background: rgba(255,255,255,0.1); border-radius: 10px;
+	}
+
+	#form { text-align:center; position: relative }
+
+	#form  input, #form textarea {
+
+		display: inline-block;
+		
+		height:15px; width: 80%; margin: 5px 0;padding:9px 7px 11px 7px; font: 12px Arial, Helvetica, sans-serif; color: #aaa;
+		
+		background: #333; border:1px solid #aaa; /* fallback for non rgba */
+		
+		background: rgba(0,0,0,0.5); border:1px solid rgba(255,255,255,0.3); border-radius: 3px; outline:none 
+	}
+
+	#form  textarea{ height:116px; overflow: auto; position: relative; height: 115px; resize:none }
+	
+	.button { 
+			
+		display:inline-block; eight: 20px;padding:12px 38px 10px 30px; border-radius:3px;
+		
+		background:url(../img/button.png) 85% 17px no-repeat #fea017;
+
+		color:#fff; font-size:20px; line-height: 18px; htext-transform:uppercase;
+		
+		white-space:nowrap; text-shadow:1px 1px rgba(0,0,0, 0.3); letter-spacing:-1px; margin: 20px auto;
+	}
+
+	.button:hover{ background-color:#908985; text-decoration:none }
+
+	
+/* make the editable area the same as on the editor */
+	
+	#product_content table { border-collapse: collapse; font-size: 1em !important; width: 100% !important; }
+	
+	#product_content table td { border: none; padding: 5px !important; vertical-align: top }
+	
+	#product_content table table td { border: 1px solid #666; border: 1px solid rgba(255,255,255,0.1) }
+	
+	#product_content table thead td { border-bottom: 2px solid #000 !important; font-weight: bold !important; }
+	
+	#product_content p { padding-bottom: 0 !important; }	
+		
+		
+		
+		
+		
+		
+
+
+
+
+
+
+

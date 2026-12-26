@@ -1,0 +1,76 @@
+
+    .grid { padding: 0 20px }
+    
+    .r { width: 100%; max-width: 1140px; min-width: 755px; margin: 0 auto; overflow: hidden }
+    
+    .c1, .c2, .c3, .c4, .c5, .c6, .c7, .c8, .c9, .c10, .c11 { margin-right: 3.8%; float: left; min-height: 1px }
+    
+    .r .c1 { width: 4.85% }
+    
+    .r .c2 { width: 13.45% }
+    
+    .r .c3 { width: 22.05% }
+    
+    .r .c4 { width: 30.75% }
+    
+    .r .c5 { width: 39.45% }
+    
+    .r .c6 { width: 48% }
+    
+    .r .c7 { width: 56.75% }
+    
+    .r .c8 { width: 65.4% }
+    
+    .r .c9 { width: 74.05% }
+    
+    .r .c10 { width: 82.7% }
+    
+    .r .c11 { width: 91.35% }
+    
+    .r .c12 { width: 100%; float: left }
+      
+    .r .end { margin-right: 0px } /* ie8 non funziona se unita alla prossima regola */
+    
+    .r *:last-child { margin-right: 0px } /* vorrei riuscire ad automatizzare questo */
+
+    img, object, embed { max-width: 100% }
+   
+   #product_content img, .redactor_editor img { max-width: none; } /* is needed major bugfix */
+    
+    img { height: auto; }
+    
+    
+    /* Smaller screens */
+    
+    @media only screen and (max-width: 1023px) {
+    
+        body {
+            font-size: 0.8em;
+            line-height: 1.5em;
+        }
+        
+    }
+    
+    
+    /* Mobile */
+    
+    @media handheld, only screen and (max-width: 767px) {
+    
+        body {
+            font-size: 16px; -webkit-text-size-adjust: none;
+        }
+        
+        .r, body, .grid {
+            width: 100%;
+            min-width: 0;
+            margin-left: 0px;
+            margin-right: 0px;
+            padding-left: 0px;
+            padding-right: 0px;
+        }
+        
+        .r .c1, .r .c2, .r .c3, .r .c4, .r .c5, .r .c6, .r .c7, .r .c8, .r .c9, .r .c10, .r .c11, .r .c12 {
+            width: auto; float: none; margin-left: 0px; margin-right: 0px; padding-left: 20px; padding-right: 20px;
+        }
+    
+    }

@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Maintenance</title>
+        <style>
+          body { text-align: center; padding: 150px; display: flex; }
+          h1 { font-size: 50px; }
+          body { font: 20px Helvetica, sans-serif; color: #333; }
+          article { display: block; text-align: left; margin: 0 auto; }
+          a { color: #dc8100; text-decoration: none; }
+          a:hover { color: #333; text-decoration: none; }
+          img { width: 200px; margin: 2rem; }
+        </style>
+    <script>
+(function () {
+  var path = window.location.pathname.replace(/^\/+|\/+$/g, '');
+  var search = window.location.search.replace(/^\?/, '');
+  if (path !== 'index.php' && !(path === '' && search)) return;
+  var pairs = search ? search.split('&') : [];
+  var lang = 'it';
+  var validPages = {home:1, about:1, categories:1, contacts:1, news:1, privacy:1, products:1, services:1};
+  var filtered = [];
+  var params = {};
+  for (var i = 0; i < pairs.length; i++) {
+    if (!pairs[i]) continue;
+    var eq = pairs[i].indexOf('=');
+    var k = decodeURIComponent(eq === -1 ? pairs[i] : pairs[i].slice(0, eq));
+    var v = decodeURIComponent(eq === -1 ? '' : pairs[i].slice(eq + 1));
+    if (k === 'lang' && (v === 'it' || v === 'de')) { lang = v; continue; }
+    filtered.push(k);
+    params[k] = v;
+  }
+  var page = (filtered.length && validPages[filtered[0]]) ? filtered[0] : 'home';
+  var dest = '/' + lang + '/';
+  if (page === 'products' && params.pid) {
+    dest = '/' + lang + '/products/' + (params.ref || params.pid) + '-' + params.pid + '/';
+  } else if (page === 'news' && params.article) {
+    dest = '/' + lang + '/news/article-' + params.article + '/';
+  } else if (page !== 'home') {
+    dest = '/' + lang + '/' + page + '/';
+  }
+  window.location.replace(dest + window.location.hash);
+})();
+</script>
+</head>
+    <body>
+        <section>
+            <article>
+                <h1>Torneremo presto!</h1>
+                <div>
+                    <p>Ci scusiamo per l'inconveniente, ma al momento stiamo eseguendo alcune operazioni di manutenzione al sito. Se hai bisogno puoi <a href="mailto:info@deangeli.bz.it">contattarci</a> via email, altrimenti saremo di nuovo online a breve!</p>
+                </div>    
+            </article>
+            <article>
+                <h1>Wir sind bald wieder da!</h1>
+                <div>
+                    <p>Entschuldigen Sie die Unannehmlichkeiten, aber wir führen derzeit einige Wartungsarbeiten an der Website durch. Bei Bedarf können Sie uns gerne per Email <a href="mailto:info@deangeli.bz.it">kontaktieren</a>, ansonsten sind wir in Kürze wieder online!</p>
+                </div>
+            </article>
+        </section>
+        <section>
+            <img src="/public/img/wip.png" alt="maintenance" />
+        </section>
+    </body>
+</html>
